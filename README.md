@@ -1,3 +1,5 @@
+# Overview 
+Allows players to flip the map in game using chat commands. This is done with the `!map` command when the player count is less than 15
 # Install
 Taking most of the install instructions from here://github.com/ElGuillermo/HLL_CRCON_Live_topstats
 - Navigate to your rcons directory `hll_rcon_tool`
