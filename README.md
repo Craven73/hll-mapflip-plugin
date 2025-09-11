@@ -10,7 +10,10 @@ Taking most of the install instructions from here://github.com/ElGuillermo/HLL_C
 - Download the map flip plugin `wget https://raw.githubusercontent.com/Craven73/hll-mapflip-plugin/refs/heads/main/map_flip.py`
 > Checkout the config section to customize. You are going to want to double check the `ACTIVE_SERVERS` variable
 - Now we need to update the hooks file. Assuming your are still in the custom_tools directory run `nano ../rcon/hooks.py`
-- At the top of the file we need to import the plugin `import custom_tools.map_flip as map_flip`
+- At the top of the file we need to import the plugin
+```py
+import custom_tools.map_flip as map_flip
+```
 - At the bottom of the file add
 ```py
 @on_chat
