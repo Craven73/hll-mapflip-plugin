@@ -24,6 +24,6 @@ def mapflip_onchat(rcon: Rcon, struct_log: StructuredLogLineWithMetaData):
 
 # Config
 There are 3 variables at the top of the file for some customization 
-- ACTIVE_SERVERS: a list containing all the servers that you want it active on. I assume your pub servers are probably number 1. So this will probably be need to changed to 2 or greater depending on how many servers you have and which is your event server
-- MAX_PLAYERS: The command will disable when there are more than this number of people in the server. This is to reduce trolling, while other people are trying to prep or host and event
-- MAP_COMMAND: Command key word
+- `ACTIVE_SERVERS`: a list containing all the servers that you want it active on. I assume your pub servers are probably number 1. So this will probably be need to changed to 2 or greater depending on how many servers you have and which is your event server
+- `MAX_PLAYERS`: The command will disable when there are more than this number of people in the server. This is to reduce trolling, while other people are trying to prep or host and event
+- `MAP_COMMAND`: Command key word
