@@ -12,7 +12,7 @@ from typing import Dict, List, Tuple
 
 # Constants for customization
 # Server number you would like to run on
-ACTIVE_SERVERS = [1]
+ACTIVE_SERVERS = [2]
 # Disable flip when more players in the server
 MAX_PLAYERS = 15
 # Command keyword
